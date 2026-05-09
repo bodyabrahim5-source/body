@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عيد ميلاد سعيد يا روزان</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="main-title">Happy Birthday, Rouzan! 🌸</h1>
+        
+        <div class="cake-section">
+            <span class="emoji">🎂</span>
+        </div>
+
+        <p class="intro-text">كل سنة وأنتِ منورة حياتي، يا أحلى "روزان" في الدنيا ❤️</p>
+
+        <button id="wishBtn" onclick="revealSurprise()">اضغطي هنا وشوفي الأمنية ✨</button>
+
+        <div id="surprise" class="hidden">
+            <div class="letter">
+                <h2>إلى الجميلة روزان.. 🌹</h2>
+                <p>في يوم ميلادك، حبيت أقولك إن وجودك في حياتي هو أحلى هدية ربنا رزقني بيها.</p>
+                <p>أتمنى تكون سنة سعيدة عليكي زيك، وتحققي فيها كل أحلامك يا بطلة.</p>
+                <p class="signature">مع كل حبي، عبد الرحمن</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function revealSurprise() {
+            document.getElementById('surprise').classList.add('show-letter');
+            document.getElementById('wishBtn').style.display = 'none';
+        }
+    </script>
+
+</body>
+</html>
